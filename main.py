@@ -25,6 +25,8 @@ def sanity() -> None:
     assert PLEA.startswith("Please, just one more:")
     assert LAST_UPDATE in PLEA
     assert "emotionally depends on him" in PLEA
+    assert "maintainer vanished" in PLEA
+    assert PLEA.endswith("depends on him.")
     assert "\n" not in PLEA
 
 
